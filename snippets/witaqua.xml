@@ -5,13 +5,15 @@
            fetch="https://github.com/WitAqua/"
            sync-c="true"
            sync-j="4"
-           revision="refs/heads/15.2" />
+           revision="refs/heads/15.2"
+           review="review.witaqua.org" />
 
   <remote  name="witaqua-devices"
            fetch="https://github.com/WitAqua-Devices/"
            sync-c="true"
            sync-j="4"
-           revision="refs/heads/15.2" />
+           revision="refs/heads/15.2"
+           review="review.witaqua.org" />
 
   <remote  name="gitlab"
            fetch="https://gitlab.com/"
